@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Siyaram Kumar | Chemistry Educator | Portfolio</title>
+
+<meta name="description" content="Official portfolio of Siyaram Kumar, Chemistry Educator at Unacademy, helping JEE and NEET aspirants through conceptual learning.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+
+--primary:#081B3A;
+--secondary:#102C5A;
+--gold:#D4AF37;
+--white:#ffffff;
+--light:#f3f6fb;
+--glass:rgba(255,255,255,.08);
+
+--shadow:0 15px 40px rgba(0,0,0,.35);
+
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+
+font-family:'Poppins',sans-serif;
+background:#07162f;
+color:white;
+overflow-x:hidden;
+
+}
+
+section{
+
+padding:90px 8%;
+
+}
+
+a{
+
+text-decoration:none;
+
+}
+
+img{
+
+max-width:100%;
+
+}
+
+h1,h2,h3{
+
+font-weight:700;
+
+}
+
+p{
+
+line-height:1.8;
+color:#d9d9d9;
+
+}
+
+/* NAVBAR */
+
+nav{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+
+backdrop-filter:blur(18px);
+background:rgba(7,22,47,.65);
+
+border-bottom:1px solid rgba(255,255,255,.08);
+
+}
+
+.logo{
+
+font-size:24px;
+font-weight:700;
+color:white;
+
+}
+
+.logo span{
+
+color:var(--gold);
+
+}
+
+.nav-links{
+
+display:flex;
+gap:30px;
+
+}
+
+.nav-links a{
+
+color:white;
+font-weight:500;
+transition:.3s;
+
+}
+
+.nav-links a:hover{
+
+color:var(--gold);
+
+}
+
+/* HERO */
+
+.hero{
+
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:60px;
+
+background:
+
+radial-gradient(circle at top right,#163b74 0%,transparent 40%),
+radial-gradient(circle at bottom left,#102B57 0%,transparent 35%),
+var(--primary);
+
+position:relative;
+overflow:hidden;
+
+}
+
+.hero::before{
+
+content:"";
+position:absolute;
+width:650px;
+height:650px;
+border-radius:50%;
+border:1px solid rgba(255,255,255,.08);
+top:-150px;
+right:-150px;
+animation:rotate 30s linear infinite;
+
+}
+
+.hero::after{
+
+content:"";
+position:absolute;
+left:-80px;
+bottom:-80px;
+width:420px;
+height:420px;
+border-radius:50%;
+border:1px solid rgba(212,175,55,.18);
+
+}
+
+@keyframes rotate{
+
+100%{
+transform:rotate(360deg);
+}
+
+}
+
+.hero-content{
+
+max-width:650px;
+z-index:2;
+
+}
+
+.hero h1{
+
+font-size:58px;
+line-height:1.2;
+margin-bottom:20px;
+
+}
+
+.hero h1 span{
+
+color:var(--gold);
+
+}
+
+.hero p{
+
+font-size:20px;
+margin-bottom:35px;
+
+}
+
+.btns{
+
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+
+}
+
+.btn{
+
+padding:15px 34px;
+border-radius:50px;
+font-weight:600;
+transition:.35s;
+display:inline-block;
+
+}
+
+.primary{
+
+background:var(--gold);
+color:#111;
+
+}
+
+.secondary{
+
+border:2px solid var(--gold);
+color:white;
+
+}
+
+.btn:hover{
+
+transform:translateY(-4px);
+
+}
+
+/* SCIENCE ART */
+
+.hero-art{
+
+flex:1;
+display:flex;
+justify-content:center;
+align-items:center;
+
+}
+
+.atom{
+
+width:350px;
+height:350px;
+border-radius:50%;
+position:relative;
+border:2px solid rgba(255,255,255,.08);
+
+animation:spin 12s linear infinite;
+
+}
+
+@keyframes spin{
+
+100%{
+transform:rotate(360deg);
+}
+
+}
+
+.orbit{
+
+position:absolute;
+border:2px solid rgba(212,175,55,.3);
+border-radius:50%;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+
+}
+
+.o1{
+
+width:300px;
+height:110px;
+
+}
+
+.o2{
+
+width:300px;
+height:110px;
+transform:translate(-50%,-50%) rotate(60deg);
+
+}
+
+.o3{
+
+width:300px;
+height:110px;
+transform:translate(-50%,-50%) rotate(-60deg);
+
+}
+
+.nucleus{
+
+width:24px;
+height:24px;
+background:var(--gold);
+border-radius:50%;
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+
+}
+
+/* GLASS */
+
+.glass{
+
+background:var(--glass);
+backdrop-filter:blur(16px);
+
+border:1px solid rgba(255,255,255,.08);
+
+border-radius:20px;
+
+box-shadow:var(--shadow);
+
+}
+
+/* HEADINGS */
+
+.title{
+
+text-align:center;
+margin-bottom:50px;
+
+}
+
+.title h2{
+
+font-size:40px;
+margin-bottom:12px;
+
+}
+
+.title span{
+
+color:var(--gold);
+
+}
+
+/* ABOUT */
+
+.about{
+
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+
+}
+
+.about-card{
+
+padding:40px;
+
+}
+
+.about ul{
+
+margin-top:20px;
+
+}
+
+.about li{
+
+margin-bottom:16px;
+
+}
+
+/* GRID */
+
+.grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:28px;
+
+}
+
+.card{
+
+padding:30px;
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+border-color:var(--gold);
+
+}
+
+.card h3{
+
+margin-bottom:15px;
+
+color:var(--gold);
+
+}
+
+/* COUNTERS */
+
+.stats{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+
+}
+
+.counter{
+
+padding:35px;
+text-align:center;
+
+}
+
+.number{
+
+font-size:45px;
+font-weight:700;
+color:var(--gold);
+
+}
+
+/* FOOTER */
+
+footer{
+
+background:#050f20;
+padding:60px 8%;
+
+}
+
+.footer-grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+
+}
+
+footer a{
+
+color:white;
+display:block;
+margin-bottom:12px;
+
+}
+
+.social{
+
+display:flex;
+gap:18px;
+font-size:22px;
+margin-top:12px;
+
+}
+
+.social a{
+
+width:45px;
+height:45px;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+background:rgba(255,255,255,.08);
+
+border-radius:50%;
+
+transition:.3s;
+
+}
+
+.social a:hover{
+
+background:var(--gold);
+color:#111;
+
+}
+
+/* BACK TO TOP */
+
+#topBtn{
+
+position:fixed;
+
+right:30px;
+bottom:30px;
+
+width:55px;
+height:55px;
+
+border:none;
+
+border-radius:50%;
+
+background:var(--gold);
+
+font-size:22px;
+
+cursor:pointer;
+
+display:none;
+
+z-index:999;
+
+box-shadow:var(--shadow);
+
+}
+
+/* REVEAL */
+
+.reveal{
+
+opacity:0;
+transform:translateY(60px);
+transition:1s;
+
+}
+
+.reveal.active{
+
+opacity:1;
+transform:none;
+
+}
+
+@media(max-width:900px){
+
+.hero{
+
+flex-direction:column;
+padding-top:120px;
+text-align:center;
+
+}
+
+.about{
+
+grid-template-columns:1fr;
+
+}
+
+.nav-links{
+
+display:none;
+
+}
+
+.hero h1{
+
+font-size:42px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+Siyaram <span>Kumar</span>
+</div>
+
+<div class="nav-links">
+<a href="about.html">About</a>
+<a href="#features">Features</a>
+<a href="#courses">Courses</a>
+<a href="#achievements">Achievements</a>
+</div>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>
+Master of Chemistry <span>Siyaram Kumar</span>
+</h1>
+
+<p>
+Helping JEE & NEET aspirants achieve their dreams through conceptual learning.
+</p>
+
+<div class="btns">
+
+<a href="https://www.youtube.com/@AutographOfLife" class="btn primary">
+Watch podcast
+</a>
+
+<a href="https://www.instagram.com/iamsiyaramkumar/" class="btn secondary">
+instagram
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-art">
+
+<div class="atom">
+
+<div class="orbit o1"></div>
+
+<div class="orbit o2"></div>
+
+<div class="orbit o3"></div>
+
+<div class="nucleus"></div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="about" class="reveal">
+
+<div class="title">
+
+<h2>About <span>Me</span></h2>
+
+</div>
+
+<div class="about">
+
+<div class="glass about-card">
+
+<h3>Chemistry Educator</h3>
+
+<p>
+
+Siyaram Kumar is a Chemistry Educator at Unacademy.
+
+</p>
+
+<ul>
+
+<li>Graduated from NIT Agartala</li>
+
+<li>Passionate about simplifying Chemistry through visual explanations and conceptual teaching.</li>
+
+<li>Dedicated to mentoring JEE and NEET aspirants.</li>
+
+</ul>
+
+</div>
+
+<div class="glass about-card">
+
+<h3>Teaching Philosophy</h3>
+
+<p>
+
+The focus is on developing conceptual understanding, problem-solving ability, and confidence through structured learning, revision, and continuous practice.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="features" class="reveal">
+
+<div class="title">
+
+<h2>Learning <span>Features</span></h2>
+
+</div>
+
+<div class="grid">
+
+<div class="glass card">
+<h3>Concept-Based Learning</h3>
+<p>Strong emphasis on understanding core Chemistry concepts.</p>
+</div>
+
+<div class="glass card">
+<h3>JEE & NEET Preparation</h3>
+<p>Focused preparation aligned with competitive examinations.</p>
+</div>
+
+<div class="glass card">
+<h3>Doubt Solving</h3>
+<p>Interactive sessions for clearing conceptual doubts.</p>
+</div>
+
+<div class="glass card">
+<h3>Practice Questions</h3>
+<p>Extensive problem-solving and application practice.</p>
+</div>
+
+<div class="glass card">
+<h3>Exam Strategy</h3>
+<p>Guidance on preparation planning and exam approach.</p>
+</div>
+
+<div class="glass card">
+<h3>Revision Classes</h3>
+<p>Systematic revision designed for better retention.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="courses" class="reveal">
+
+<div class="title">
+
+<h2>Courses</h2>
+
+</div>
+
+<div class="grid">
+
+<div class="glass card">
+<h3>Physical Chemistry</h3>
+</div>
+
+<div class="glass card">
+<h3>Organic Chemistry</h3>
+</div>
+
+<div class="glass card">
+<h3>Inorganic Chemistry</h3>
+</div>
+
+<div class="glass card">
+<h3>Complete JEE Course</h3>
+</div>
+
+<div class="glass card">
+<h3>Complete NEET Course</h3>
+</div>
+
+</div>
+
+</section>
+
+<section id="achievements" class="reveal">
+
+<div class="title">
+
+<h2>Achievements</h2>
+
+</div>
+
+<div class="stats">
+
+<div class="glass counter">
+
+<div class="number" data-target="0">0</div>
+
+<p>Years of Experience<br><small><strong>15+</strong></small></p>
+
+</div>
+
+<div class="glass counter">
+
+<div class="number" data-target="0">0</div>
+
+<p>Students Mentored<br><small><strong>1000+</strong></small></p>
+
+</div>
+
+<div class="glass counter">
+
+<h3>Experienced Chemistry Faculty</h3>
+
+</div>
+
+<div class="glass counter">
+
+<h3>Expert in JEE & NEET Preparation</h3>
+
+</div>
+
+<div class="glass counter">
+
+<h3>Graduate from NIT Agartala </h3>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="footer-grid">
+
+<div>
+
+<h3>Siyaram Kumar</h3>
+
+<p>
+
+Chemistry Educator
+
+</p>
+
+</div>
+
+<div>
+
+<h3>Quick Links</h3>
+
+<a href="#about">About</a>
+
+<a href="#features">Features</a>
+
+<a href="#courses">Courses</a>
+
+<a href="#achievements">Achievements</a>
+
+</div>
+
+<div>
+
+<h3>Follow</h3>
+
+<div class="social">
+
+<a href="#">🌐</a>
+
+<a href="#">▶</a>
+
+<a href="#">📘</a>
+
+<a href="#">📷</a>
+
+</div>
+
+</div>
+
+</div>
+
+<br>
+
+<hr style="border-color:rgba(255,255,255,.1);">
+
+<br>
+
+<hr style="border-color:rgba(255,255,255,.1); margin:30px 0;">
+
+<h3 style="text-align:center;">
+    Created with ❤️ by SHAURYA YADAV for SIYARAM KUMAR
+</h3>
+
+</footer>
+
+<button id="topBtn">↑</button>
+
+<script>
+
+/* Reveal */
+
+const reveals=document.querySelectorAll('.reveal');
+
+window.addEventListener('scroll',()=>{
+
+reveals.forEach(r=>{
+
+const top=r.getBoundingClientRect().top;
+
+if(top<window.innerHeight-120){
+
+r.classList.add('active');
+
+}
+
+});
+
+});
+
+/* Counter */
+
+const counters=document.querySelectorAll('.number');
+
+const runCounter=()=>{
+
+counters.forEach(counter=>{
+
+const target=+counter.dataset.target;
+
+let count=0;
+
+if(target===0){
+
+counter.innerText="—";
+
+return;
+
+}
+
+const inc=target/100;
+
+const update=()=>{
+
+count+=inc;
+
+if(count<target){
+
+counter.innerText=Math.floor(count);
+
+requestAnimationFrame(update);
+
+}else{
+
+counter.innerText=target;
+
+}
+
+};
+
+update();
+
+});
+
+};
+
+runCounter();
+
+/* Back to Top */
+
+const topBtn=document.getElementById("topBtn");
+
+window.onscroll=()=>{
+
+if(window.scrollY>400){
+
+topBtn.style.display="block";
+
+}else{
+
+topBtn.style.display="none";
+
+}
+
+};
+
+topBtn.onclick=()=>{
+
+window.scrollTo({
+
+top:0,
+
+behavior:"smooth"
+
+});
+
+};
+
+</script>
+
+</body>
+</html>

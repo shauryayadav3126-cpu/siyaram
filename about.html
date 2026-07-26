@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About Siyaram Kumar</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#050B18;
+color:white;
+overflow-x:hidden;
+}
+
+/* Background */
+
+body::before{
+content:"";
+position:fixed;
+inset:0;
+background:
+radial-gradient(circle at 20% 20%,rgba(0,191,255,.25),transparent 30%),
+radial-gradient(circle at 80% 80%,rgba(65,105,225,.25),transparent 30%);
+z-index:-2;
+animation:move 10s infinite alternate;
+}
+
+@keyframes move{
+0%{transform:translate(-4%,-3%);}
+100%{transform:translate(4%,4%);}
+}
+
+/* Header */
+
+header{
+padding:70px 20px;
+text-align:center;
+background:linear-gradient(135deg,#081C3A,#102A56,#081C3A);
+box-shadow:0 0 25px #00BFFF;
+}
+
+header h1{
+font-size:3.5rem;
+font-family:'Cinzel',serif;
+color:#87CEFA;
+text-shadow:
+0 0 10px #00BFFF,
+0 0 25px #1E90FF;
+}
+
+header p{
+margin-top:15px;
+font-size:20px;
+color:#B0E0FF;
+}
+
+/* Hero */
+
+.hero{
+width:90%;
+max-width:1200px;
+margin:60px auto;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:50px;
+flex-wrap:wrap;
+}
+
+    
+
+.about{
+max-width:650px;
+}
+
+.about h2{
+font-size:2.2rem;
+font-family:'Cinzel',serif;
+color:#87CEFA;
+margin-bottom:20px;
+}
+
+.about p{
+line-height:1.9;
+font-size:17px;
+color:#ddd;
+}
+
+/* Section */
+
+section{
+padding:40px 8%;
+}
+
+.title{
+text-align:center;
+font-size:2.7rem;
+font-family:'Cinzel',serif;
+color:#87CEFA;
+margin-bottom:50px;
+text-shadow:0 0 20px #00BFFF;
+}
+
+/* Cards */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:linear-gradient(135deg,#0A2540,#123A6B,#0A2540);
+padding:30px;
+border-radius:20px;
+border:2px solid #00BFFF;
+position:relative;
+overflow:hidden;
+transition:.4s;
+box-shadow:0 10px 25px rgba(30,144,255,.3);
+}
+
+.card::before{
+content:"";
+position:absolute;
+top:0;
+left:-100%;
+width:100%;
+height:100%;
+background:linear-gradient(
+120deg,
+transparent,
+rgba(255,255,255,.15),
+transparent
+);
+transition:.8s;
+}
+
+.card:hover::before{
+left:100%;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:
+0 0 20px #00BFFF,
+0 0 40px #1E90FF,
+0 0 70px #4169E1;
+}
+
+.card h3{
+color:#87CEFA;
+margin-bottom:15px;
+font-size:24px;
+}
+
+.card ul{
+padding-left:20px;
+line-height:2;
+}
+
+.card p{
+line-height:1.8;
+}
+
+/* Footer */
+
+footer{
+margin-top:50px;
+padding:25px;
+text-align:center;
+background:#081C3A;
+border-top:2px solid #00BFFF;
+color:#B0E0FF;
+}
+
+@media(max-width:768px){
+
+header h1{
+font-size:2.5rem;
+}
+
+.hero{
+flex-direction:column;
+}
+
+.hero img{
+width:220px;
+height:220px;
+}
+
+.title{
+font-size:2rem;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>CHEMISTRY KING </h1>
+
+<p>Chemistry Mentor • Unacademy Educator • IIT-JEE Specialist</p>
+
+</header>
+
+<div class="hero">
+
+
+<div class="about">
+
+<h2>About Siyaram Kumar</h2>
+
+<p>
+
+Siyaram Kumar is a renowned Chemistry educator known for mentoring IIT-JEE aspirants through concept-driven teaching. His engaging classroom style and simplified explanations have helped thousands of students strengthen their understanding of Chemistry and prepare for competitive examinations.
+
+</p>
+
+</div>
+
+</div>
+
+<section>
+
+<h2 class="title">Qualifications & Professional Profile</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>🎓 Education</h3>
+
+<p>
+Bachelor's Degree from
+<strong>National Institute of Technology (NIT), Agartala</strong>.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>👨‍🏫 Teaching Experience</h3>
+
+<ul>
+
+<li>15+ Years of Teaching Experience</li>
+<li>Senior Chemistry Educator at Unacademy</li>
+<li>Former Faculty at FIITJEE</li>
+<li>Former Faculty at Resonance</li>
+<li>Former Faculty at PACE IIT & Medical</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>🧪 Areas of Expertise</h3>
+
+<ul>
+
+<li>JEE Main Chemistry</li>
+<li>JEE Advanced Chemistry</li>
+<li>Physical Chemistry</li>
+<li>Organic Chemistry</li>
+<li>Inorganic Chemistry</li>
+<li>Concept-Based Learning</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>🏆 Professional Roles</h3>
+
+<ul>
+
+<li>Chemistry Mentor</li>
+<li>Academic Leader</li>
+<li>Career Guide</li>
+<li>Online & Offline Educator</li>
+<li>Motivational Speaker</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+
+Created with ❤️ by <strong>Shaurya Pratap Yadav</strong>
+
+<br><br>
+
+Dedicated to <strong>Siyaram Kumar Sir</strong>
+
+</p>
+
+</footer>
+
+</body>
+</html>
